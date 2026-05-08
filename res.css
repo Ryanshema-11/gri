@@ -1,0 +1,33 @@
+container {
+padding: 0;
+margin: 0;
+box-sizing: 0;
+
+}
+body{
+    font-family: sans-serif
+}
+header {
+    color:rgb(31, 31, 255);
+      grid-template-columns: 250px 300px 200px;
+      grid-column: 1/4;
+
+}
+main{
+    grid-template-columns: 1fr;
+    color:rgb(226, 7, 197);
+}
+aside {
+    grid-column: 1/2;
+    color:rgb(255, 255, 30)
+}
+footer {
+
+    color:rgb(43, 255, 43)
+    grid
+}
+
+
+
+
+
